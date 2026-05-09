@@ -1,0 +1,49 @@
+State,State_Code,Store_Count,Region
+Alabama,AL,993,South
+Arizona,AZ,593,West
+Arkansas,AR,146,South
+California,CA,261,West
+Colorado,CO,82,West
+Connecticut,CT,102,Northeast
+Delaware,DE,59,Northeast
+Florida,FL,1091,South
+Georgia,GA,1142,South
+Idaho,ID,9,West
+Illinois,IL,726,Midwest
+Indiana,IN,724,Midwest
+Iowa,IA,342,Midwest
+Kansas,KS,275,Midwest
+Kentucky,KY,810,South
+Louisiana,LA,688,South
+Maine,ME,74,Northeast
+Maryland,MD,170,Northeast
+Massachusetts,MA,57,Northeast
+Michigan,MI,771,Midwest
+Minnesota,MN,229,Midwest
+Mississippi,MS,675,South
+Missouri,MO,694,Midwest
+Montana,MT,12,West
+Nebraska,NE,154,Midwest
+Nevada,NV,24,West
+New Hampshire,NH,47,Northeast
+New Jersey,NJ,190,Northeast
+New Mexico,NM,157,West
+New York,NY,623,Northeast
+North Carolina,NC,1150,South
+North Dakota,ND,73,Midwest
+Ohio,OH,1039,Midwest
+Oklahoma,OK,601,South
+Oregon,OR,89,West
+Pennsylvania,PA,1005,Northeast
+Rhode Island,RI,26,Northeast
+South Carolina,SC,703,South
+South Dakota,SD,83,Midwest
+Tennessee,TN,1043,South
+Texas,TX,1948,South
+Utah,UT,15,West
+Vermont,VT,43,Northeast
+Virginia,VA,503,South
+Washington,WA,48,West
+West Virginia,WV,319,South
+Wisconsin,WI,301,Midwest
+Wyoming,WY,33,West
